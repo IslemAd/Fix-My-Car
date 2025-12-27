@@ -1,0 +1,497 @@
+{
+  "ABS System - ABS Control Module": {
+    "estimated_cost_min": 200.0,
+    "estimated_cost_max": 500.0,
+    "repair_action": "Inspect and repair ABS Control Module. Check wiring and connections."
+  },
+  "ABS System - ABS Wheel Speed Sensor": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair ABS Wheel Speed Sensor. Check wiring and connections."
+  },
+  "ABS System - Brake Booster": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Booster. Check wiring and connections."
+  },
+  "ABS System - Brake Caliper": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Caliper. Check wiring and connections."
+  },
+  "ABS System - Brake Hose": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Hose. Check wiring and connections."
+  },
+  "ABS System - Brake Master Cylinder": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Master Cylinder. Check wiring and connections."
+  },
+  "ABS System - Brake Pad": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Pad. Check wiring and connections."
+  },
+  "ABS System - Brake Rotor": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Rotor. Check wiring and connections."
+  },
+  "ABS System - Brake Shoe & Drum": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Brake Shoe & Drum. Check wiring and connections."
+  },
+  "Air Conditioning System - AC Compressor": {
+    "estimated_cost_min": 250.0,
+    "estimated_cost_max": 625.0,
+    "repair_action": "Service or replace AC Compressor. Check refrigerant levels."
+  },
+  "Air Conditioning System - AC Condenser": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace AC Condenser. Check refrigerant levels."
+  },
+  "Air Conditioning System - AC Evaporator": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace AC Evaporator. Check refrigerant levels."
+  },
+  "Air Conditioning System - AC Recharge": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace AC Recharge. Check refrigerant levels."
+  },
+  "Air Conditioning System - Air Conditioning Diagnosis": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace Air Conditioning Diagnosis. Check refrigerant levels."
+  },
+  "Air Conditioning System - Cabin Air Filter": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace Cabin Air Filter. Check refrigerant levels."
+  },
+  "Air Conditioning System - Heater Blower Motor": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace Heater Blower Motor. Check refrigerant levels."
+  },
+  "Air Conditioning System - Heater Blower Motor Resistor": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Service or replace Heater Blower Motor Resistor. Check refrigerant levels."
+  },
+  "Cooling System - Coolant/Antifreeze": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Coolant/Antifreeze. Check coolant levels and leaks."
+  },
+  "Cooling System - Coolant Leak Diagnosis": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Coolant Leak Diagnosis. Check coolant levels and leaks."
+  },
+  "Cooling System - Engine Cooling System": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Engine Cooling System. Check coolant levels and leaks."
+  },
+  "Cooling System - Heater Core": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Heater Core. Check coolant levels and leaks."
+  },
+  "Cooling System - Heater Hose": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Heater Hose. Check coolant levels and leaks."
+  },
+  "Cooling System - Radiator/Cooling Fan": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Radiator/Cooling Fan. Check coolant levels and leaks."
+  },
+  "Cooling System - Radiator Hose": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Radiator Hose. Check coolant levels and leaks."
+  },
+  "Cooling System - Water Pump": {
+    "estimated_cost_min": 80.0,
+    "estimated_cost_max": 200.0,
+    "repair_action": "Repair or replace Water Pump. Check coolant levels and leaks."
+  },
+  "Drivetrain - Bevel Gears": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Bevel Gears. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Center Differential": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Center Differential. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Clutch Cable": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Clutch Cable. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Clutch Slave Cylinder": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Clutch Slave Cylinder. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Differential": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Differential. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Live Axle": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Live Axle. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Rigid Axle": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Rigid Axle. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Slushbox": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Slushbox. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Universal Joint": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Universal Joint. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Viscous Coupling": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Viscous Coupling. Consult a mechanic for detailed diagnosis."
+  },
+  "Electrical System - Battery Replacement": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Battery Replacement. Check connections and fuses."
+  },
+  "Electrical System - Charging System": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Charging System. Check connections and fuses."
+  },
+  "Electrical System - Check Engine Light Diagnosis": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Check Engine Light Diagnosis. Check connections and fuses."
+  },
+  "Electrical System - Door Window Motor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Door Window Motor. Check connections and fuses."
+  },
+  "Electrical System - Door Window Regulator": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Door Window Regulator. Check connections and fuses."
+  },
+  "Electrical System - Headlamp Bulb": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Headlamp Bulb. Check connections and fuses."
+  },
+  "Electrical System - Ignition Distributor Cap": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Ignition Distributor Cap. Check connections and fuses."
+  },
+  "Electrical System - Ignition Wire Set": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Ignition Wire Set. Check connections and fuses."
+  },
+  "Electrical System - Power Door Lock Actuator": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Power Door Lock Actuator. Check connections and fuses."
+  },
+  "Electrical System - Starter Motor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Starter Motor. Check connections and fuses."
+  },
+  "Electrical System - Windshield Washer Pump": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Windshield Washer Pump. Check connections and fuses."
+  },
+  "Electrical System - Wiper Motor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Wiper Motor. Check connections and fuses."
+  },
+  "Emissions System - Canister Purge Valve": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Canister Purge Valve. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Catalytic Converter": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Catalytic Converter. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Charcoal Canister": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Charcoal Canister. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Exhaust Manifold": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Exhaust Manifold. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Exhaust Manifold Gasket": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Exhaust Manifold Gasket. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Fuel Tank Pressure Sensor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Fuel Tank Pressure Sensor. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Knock Sensor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Knock Sensor. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - M.A.P. Sensor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair M.A.P. Sensor. Consult a mechanic for detailed diagnosis."
+  },
+  "Emissions System - Oxygen Sensor": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Oxygen Sensor. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Balance Shaft": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Balance Shaft. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Boost Pressure": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Boost Pressure. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Diesel Injection Pump": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Diesel Injection Pump. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Diesel Glow Plug": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Diesel Glow Plug. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Engine Mounts": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Engine Mounts. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Exhaust Valve": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Exhaust Valve. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Fuel Injector": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Fuel Injector. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Idle Air Control Valve": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Idle Air Control Valve. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Intake Valve": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Intake Valve. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Oil Pump": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Oil Pump. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Piston Rings": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Piston Rings. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Timing Belt": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Timing Belt. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Valve Cover Gasket": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Valve Cover Gasket. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Components - Fan Belt": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Fan Belt. Consult a mechanic for detailed diagnosis."
+  },
+  "Electrical System - Horn": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Horn. Check connections and fuses."
+  },
+  "Electrical System - Battery Charging": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Diagnose and repair Battery Charging. Check connections and fuses."
+  },
+  "Engine Components - Engine Belt": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Engine Belt. Consult a mechanic for detailed diagnosis."
+  },
+  "Steering - Steering Noise": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Steering Noise. Consult a mechanic for detailed diagnosis."
+  },
+  "Drivetrain - Shaft and Tires": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Shaft and Tires. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Compartment - Air Filter": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Air Filter. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Compartment - Engine Control Unit (ECU)": {
+    "estimated_cost_min": 150.0,
+    "estimated_cost_max": 375.0,
+    "repair_action": "Inspect and repair Engine Control Unit (ECU). Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Compartment - Engine Oil": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Engine Oil. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Compartment - Fuel Filter": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Fuel Filter. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Compartment - PCV Valve": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair PCV Valve. Consult a mechanic for detailed diagnosis."
+  },
+  "Engine Compartment - Throttle Body": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Throttle Body. Consult a mechanic for detailed diagnosis."
+  },
+  "Fuel System - Fuel Injector": {
+    "estimated_cost_min": 120.0,
+    "estimated_cost_max": 300.0,
+    "repair_action": "Inspect and repair Fuel Injector. Check fuel pressure and filters."
+  },
+  "Fuel System - Fuel Pressure Regulator": {
+    "estimated_cost_min": 120.0,
+    "estimated_cost_max": 300.0,
+    "repair_action": "Inspect and repair Fuel Pressure Regulator. Check fuel pressure and filters."
+  },
+  "Fuel System - Fuel Pump": {
+    "estimated_cost_min": 120.0,
+    "estimated_cost_max": 300.0,
+    "repair_action": "Inspect and repair Fuel Pump. Check fuel pressure and filters."
+  },
+  "Fuel System - Fuel Tank": {
+    "estimated_cost_min": 120.0,
+    "estimated_cost_max": 300.0,
+    "repair_action": "Inspect and repair Fuel Tank. Check fuel pressure and filters."
+  },
+  "Fuel System - Throttle Position Sensor": {
+    "estimated_cost_min": 120.0,
+    "estimated_cost_max": 300.0,
+    "repair_action": "Inspect and repair Throttle Position Sensor. Check fuel pressure and filters."
+  },
+  "Liquid Systems - Brake Fluid": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Brake Fluid. Consult a mechanic for detailed diagnosis."
+  },
+  "Liquid Systems - Coolant Reservoir": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Coolant Reservoir. Consult a mechanic for detailed diagnosis."
+  },
+  "Liquid Systems - Power Steering Fluid": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Power Steering Fluid. Consult a mechanic for detailed diagnosis."
+  },
+  "Liquid Systems - Radiator": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Radiator. Consult a mechanic for detailed diagnosis."
+  },
+  "Liquid Systems - Windshield Washer Fluid": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Windshield Washer Fluid. Consult a mechanic for detailed diagnosis."
+  },
+  "Transmission - Clutch Master Cylinder": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Clutch Master Cylinder. Consult a mechanic for detailed diagnosis."
+  },
+  "Transmission - Torque Converter": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Torque Converter. Consult a mechanic for detailed diagnosis."
+  },
+  "Transmission - Transmission Fluid": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Transmission Fluid. Consult a mechanic for detailed diagnosis."
+  },
+  "Transmission - Transmission Filter": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Transmission Filter. Consult a mechanic for detailed diagnosis."
+  },
+  "Transmission - Transmission Solenoid": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Transmission Solenoid. Consult a mechanic for detailed diagnosis."
+  },
+  "Wheels & Tires - Wheel Bearing": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Wheel Bearing. Consult a mechanic for detailed diagnosis."
+  },
+  "Wheels & Tires - Tire Pressure Monitoring System (TPMS)": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Tire Pressure Monitoring System (TPMS). Consult a mechanic for detailed diagnosis."
+  },
+  "Wheels & Tires - Wheel Hub": {
+    "estimated_cost_min": 100.0,
+    "estimated_cost_max": 250.0,
+    "repair_action": "Inspect and repair Wheel Hub. Consult a mechanic for detailed diagnosis."
+  }
+}

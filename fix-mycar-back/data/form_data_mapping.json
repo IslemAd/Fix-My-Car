@@ -1,0 +1,790 @@
+{
+  "symptoms": [
+    {
+      "id": "abs_light_stays_on",
+      "label": "ABS light stays on",
+      "original": "ABS light stays on"
+    },
+    {
+      "id": "abs_warning_light_on",
+      "label": "ABS warning light on",
+      "original": "ABS warning light on"
+    },
+    {
+      "id": "ac_not_cooling_at_idle",
+      "label": "AC not cooling at idle",
+      "original": "AC not cooling at idle"
+    },
+    {
+      "id": "ac_system_not_cooling",
+      "label": "AC system not cooling",
+      "original": "AC system not cooling"
+    },
+    {
+      "id": "ac_system_not_working",
+      "label": "AC system not working",
+      "original": "AC system not working"
+    },
+    {
+      "id": "axle_noise_while_turning",
+      "label": "Axle noise while turning",
+      "original": "Axle noise while turning"
+    },
+    {
+      "id": "battery_warning_light_on",
+      "label": "Battery warning light on",
+      "original": "Battery warning light on"
+    },
+    {
+      "id": "black_smoke_from_exhaust",
+      "label": "Black smoke from exhaust",
+      "original": "Black smoke from exhaust"
+    },
+    {
+      "id": "blue_smoke_from_exhaust",
+      "label": "Blue smoke from exhaust",
+      "original": "Blue smoke from exhaust"
+    },
+    {
+      "id": "brake_dragging",
+      "label": "Brake dragging",
+      "original": "Brake dragging"
+    },
+    {
+      "id": "brake_fluid_leak",
+      "label": "Brake fluid leak",
+      "original": "Brake fluid leak"
+    },
+    {
+      "id": "brake_fluid_leaks",
+      "label": "Brake fluid leaks",
+      "original": "Brake fluid leaks"
+    },
+    {
+      "id": "brake_pedal_pulsation",
+      "label": "Brake pedal pulsation",
+      "original": "Brake pedal pulsation"
+    },
+    {
+      "id": "brake_pulling_to_one_side",
+      "label": "Brake pulling to one side",
+      "original": "Brake pulling to one side"
+    },
+    {
+      "id": "brake_warning_light_on",
+      "label": "Brake warning light on",
+      "original": "Brake warning light on"
+    },
+    {
+      "id": "burning_oil_smell_from_engine_bay",
+      "label": "Burning oil smell from engine bay",
+      "original": "Burning oil smell from engine bay"
+    },
+    {
+      "id": "check_engine_light_on",
+      "label": "Check engine light on",
+      "original": "Check engine light on"
+    },
+    {
+      "id": "clicking_or_popping_noise_when_turning",
+      "label": "Clicking or popping noise when turning",
+      "original": "Clicking or popping noise when turning"
+    },
+    {
+      "id": "clicking_sound_from_door",
+      "label": "Clicking sound from door",
+      "original": "Clicking sound from door"
+    },
+    {
+      "id": "clicking_sound_when_key_is_turned",
+      "label": "Clicking sound when key is turned",
+      "original": "Clicking sound when key is turned"
+    },
+    {
+      "id": "clicking_sound_when_starting",
+      "label": "Clicking sound when starting",
+      "original": "Clicking sound when starting"
+    },
+    {
+      "id": "clunking_noise_when_accelerating",
+      "label": "Clunking noise when accelerating",
+      "original": "Clunking noise when accelerating"
+    },
+    {
+      "id": "clunking_noise_when_shifting",
+      "label": "Clunking noise when shifting",
+      "original": "Clunking noise when shifting"
+    },
+    {
+      "id": "clutch_pedal_feels_loose",
+      "label": "Clutch pedal feels loose",
+      "original": "Clutch pedal feels loose"
+    },
+    {
+      "id": "clutch_pedal_feels_spongy",
+      "label": "Clutch pedal feels spongy",
+      "original": "Clutch pedal feels spongy"
+    },
+    {
+      "id": "clutch_slipping",
+      "label": "Clutch slipping",
+      "original": "Clutch slipping"
+    },
+    {
+      "id": "coolant_leak",
+      "label": "Coolant leak",
+      "original": "Coolant leak"
+    },
+    {
+      "id": "coolant_leak_near_front_of_engine",
+      "label": "Coolant leak near front of engine",
+      "original": "Coolant leak near front of engine"
+    },
+    {
+      "id": "coolant_leak_under_vehicle",
+      "label": "Coolant leak under vehicle",
+      "original": "Coolant leak under vehicle"
+    },
+    {
+      "id": "coolant_leaks_under_the_vehicle",
+      "label": "Coolant leaks under the vehicle",
+      "original": "Coolant leaks under the vehicle"
+    },
+    {
+      "id": "coolant_odor_in_cabin",
+      "label": "Coolant odor in cabin",
+      "original": "Coolant odor in cabin"
+    },
+    {
+      "id": "decreased_engine_performance",
+      "label": "Decreased engine performance",
+      "original": "Decreased engine performance"
+    },
+    {
+      "id": "delay_in_gear_engagement",
+      "label": "Delay in gear engagement",
+      "original": "Delay in gear engagement"
+    },
+    {
+      "id": "delayed_shifting",
+      "label": "Delayed shifting",
+      "original": "Delayed shifting"
+    },
+    {
+      "id": "difficulty_engaging_gears",
+      "label": "Difficulty engaging gears",
+      "original": "Difficulty engaging gears"
+    },
+    {
+      "id": "difficulty_shifting_gears",
+      "label": "Difficulty shifting gears",
+      "original": "Difficulty shifting gears"
+    },
+    {
+      "id": "difficulty_starting_engine",
+      "label": "Difficulty starting engine",
+      "original": "Difficulty starting engine"
+    },
+    {
+      "id": "dim_headlight",
+      "label": "Dim headlight",
+      "original": "Dim headlight"
+    },
+    {
+      "id": "dim_headlights",
+      "label": "Dim headlights",
+      "original": "Dim headlights"
+    },
+    {
+      "id": "door_lock_not_responding",
+      "label": "Door lock not responding",
+      "original": "Door lock not responding"
+    },
+    {
+      "id": "driveline_vibration",
+      "label": "Driveline vibration",
+      "original": "Driveline vibration"
+    },
+    {
+      "id": "engine_cranks_slowly",
+      "label": "Engine cranks slowly",
+      "original": "Engine cranks slowly"
+    },
+    {
+      "id": "engine_does_not_crank",
+      "label": "Engine does not crank",
+      "original": "Engine does not crank"
+    },
+    {
+      "id": "engine_hesitates_on_acceleration",
+      "label": "Engine hesitates on acceleration",
+      "original": "Engine hesitates on acceleration"
+    },
+    {
+      "id": "engine_knocking_noise",
+      "label": "Engine knocking noise",
+      "original": "Engine knocking noise"
+    },
+    {
+      "id": "engine_knocking_pinging",
+      "label": "Engine knocking/pinging",
+      "original": "Engine knocking/pinging"
+    },
+    {
+      "id": "engine_misfires",
+      "label": "Engine misfires",
+      "original": "Engine misfires"
+    },
+    {
+      "id": "engine_overheating",
+      "label": "Engine overheating",
+      "original": "Engine overheating"
+    },
+    {
+      "id": "engine_performance_issues",
+      "label": "Engine performance issues",
+      "original": "Engine performance issues"
+    },
+    {
+      "id": "engine_sputters_at_high_speeds",
+      "label": "Engine sputters at high speeds",
+      "original": "Engine sputters at high speeds"
+    },
+    {
+      "id": "engine_stalls",
+      "label": "Engine stalls",
+      "original": "Engine stalls"
+    },
+    {
+      "id": "engine_stalls_at_high_speeds",
+      "label": "Engine stalls at high speeds",
+      "original": "Engine stalls at high speeds"
+    },
+    {
+      "id": "engine_vibration",
+      "label": "Engine vibration",
+      "original": "Engine vibration"
+    },
+    {
+      "id": "engine_won't_start",
+      "label": "Engine won't start",
+      "original": "Engine won't start"
+    },
+    {
+      "id": "erratic_idle_speed",
+      "label": "Erratic idle speed",
+      "original": "Erratic idle speed"
+    },
+    {
+      "id": "erratic_shifting",
+      "label": "Erratic shifting",
+      "original": "Erratic shifting"
+    },
+    {
+      "id": "erratic_speedometer",
+      "label": "Erratic speedometer",
+      "original": "Erratic speedometer"
+    },
+    {
+      "id": "excessive_engine_movement",
+      "label": "Excessive engine movement",
+      "original": "Excessive engine movement"
+    },
+    {
+      "id": "exhaust_smell_in_cabin",
+      "label": "Exhaust smell in cabin",
+      "original": "Exhaust smell in cabin"
+    },
+    {
+      "id": "fluid_leak_near_clutch_pedal",
+      "label": "Fluid leak near clutch pedal",
+      "original": "Fluid leak near clutch pedal"
+    },
+    {
+      "id": "fuel_odor_from_vehicle",
+      "label": "Fuel odor from vehicle",
+      "original": "Fuel odor from vehicle"
+    },
+    {
+      "id": "fuel_odor_inside_vehicle",
+      "label": "Fuel odor inside vehicle",
+      "original": "Fuel odor inside vehicle"
+    },
+    {
+      "id": "gas_cap_warning_light",
+      "label": "Gas cap warning light",
+      "original": "Gas cap warning light"
+    },
+    {
+      "id": "gears_slipping",
+      "label": "Gears slipping",
+      "original": "Gears slipping"
+    },
+    {
+      "id": "glow_plug_indicator_light_stays_on",
+      "label": "Glow plug indicator light stays on",
+      "original": "Glow plug indicator light stays on"
+    },
+    {
+      "id": "grinding_noise_from_wheels",
+      "label": "Grinding noise from wheels",
+      "original": "Grinding noise from wheels"
+    },
+    {
+      "id": "hvac_fan_only_works_on_certain_settings",
+      "label": "HVAC fan only works on certain settings",
+      "original": "HVAC fan only works on certain settings"
+    },
+    {
+      "id": "hvac_fan_speed_erratic",
+      "label": "HVAC fan speed erratic",
+      "original": "HVAC fan speed erratic"
+    },
+    {
+      "id": "hard_brake_pedal",
+      "label": "Hard brake pedal",
+      "original": "Hard brake pedal"
+    },
+    {
+      "id": "hard_starting_in_cold_weather",
+      "label": "Hard starting in cold weather",
+      "original": "Hard starting in cold weather"
+    },
+    {
+      "id": "headlight_not_working",
+      "label": "Headlight not working",
+      "original": "Headlight not working"
+    },
+    {
+      "id": "loss_of_engine_power",
+      "label": "Loss of engine power",
+      "original": "Loss of engine power"
+    },
+    {
+      "id": "loss_of_power",
+      "label": "Loss of power",
+      "original": "Loss of power"
+    },
+    {
+      "id": "loud_engine_noise",
+      "label": "Loud engine noise",
+      "original": "Loud engine noise"
+    },
+    {
+      "id": "loud_exhaust_noise",
+      "label": "Loud exhaust noise",
+      "original": "Loud exhaust noise"
+    },
+    {
+      "id": "loud_noise_from_hvac_system",
+      "label": "Loud noise from HVAC system",
+      "original": "Loud noise from HVAC system"
+    },
+    {
+      "id": "loud_noise_from_rear_axle",
+      "label": "Loud noise from rear axle",
+      "original": "Loud noise from rear axle"
+    },
+    {
+      "id": "loud_noise_when_ac_is_on",
+      "label": "Loud noise when AC is on",
+      "original": "Loud noise when AC is on"
+    },
+    {
+      "id": "low_ac_system_pressure",
+      "label": "Low AC system pressure",
+      "original": "Low AC system pressure"
+    },
+    {
+      "id": "low_coolant_warning_light",
+      "label": "Low coolant warning light",
+      "original": "Low coolant warning light"
+    },
+    {
+      "id": "low_oil_pressure_warning_light",
+      "label": "Low oil pressure warning light",
+      "original": "Low oil pressure warning light"
+    },
+    {
+      "id": "low_tire_pressure",
+      "label": "Low tire pressure",
+      "original": "Low tire pressure"
+    },
+    {
+      "id": "low_voltage",
+      "label": "Low voltage",
+      "original": "Low voltage"
+    },
+    {
+      "id": "musty_odor_from_vents",
+      "label": "Musty odor from vents",
+      "original": "Musty odor from vents"
+    },
+    {
+      "id": "no_air_from_vents",
+      "label": "No air from vents",
+      "original": "No air from vents"
+    },
+    {
+      "id": "no_cold_air_from_vents",
+      "label": "No cold air from vents",
+      "original": "No cold air from vents"
+    },
+    {
+      "id": "no_heat_from_vents",
+      "label": "No heat from vents",
+      "original": "No heat from vents"
+    },
+    {
+      "id": "no_sound_when_horn_button_pressed",
+      "label": "No sound when horn button pressed",
+      "original": "No sound when horn button pressed"
+    },
+    {
+      "id": "no_washer_fluid_spray",
+      "label": "No washer fluid spray",
+      "original": "No washer fluid spray"
+    },
+    {
+      "id": "noise_from_drivetrain_while_turning",
+      "label": "Noise from drivetrain while turning",
+      "original": "Noise from drivetrain while turning"
+    },
+    {
+      "id": "noise_when_turning_steering_wheel",
+      "label": "Noise when turning steering wheel",
+      "original": "Noise when turning steering wheel"
+    },
+    {
+      "id": "oil_leak_around_valve_cover",
+      "label": "Oil leak around valve cover",
+      "original": "Oil leak around valve cover"
+    },
+    {
+      "id": "oil_leaks",
+      "label": "Oil leaks",
+      "original": "Oil leaks"
+    },
+    {
+      "id": "poor_acceleration",
+      "label": "Poor acceleration",
+      "original": "Poor acceleration"
+    },
+    {
+      "id": "poor_engine_performance",
+      "label": "Poor engine performance",
+      "original": "Poor engine performance"
+    },
+    {
+      "id": "poor_fuel_economy",
+      "label": "Poor fuel economy",
+      "original": "Poor fuel economy"
+    },
+    {
+      "id": "reduced_airflow_from_vents",
+      "label": "Reduced airflow from vents",
+      "original": "Reduced airflow from vents"
+    },
+    {
+      "id": "rotten_egg_smell_from_exhaust",
+      "label": "Rotten egg smell from exhaust",
+      "original": "Rotten egg smell from exhaust"
+    },
+    {
+      "id": "rough_idle",
+      "label": "Rough idle",
+      "original": "Rough idle"
+    },
+    {
+      "id": "shuddering_during_acceleration",
+      "label": "Shuddering during acceleration",
+      "original": "Shuddering during acceleration"
+    },
+    {
+      "id": "slipping_gears",
+      "label": "Slipping gears",
+      "original": "Slipping gears"
+    },
+    {
+      "id": "soft_brake_pedal",
+      "label": "Soft brake pedal",
+      "original": "Soft brake pedal"
+    },
+    {
+      "id": "soft_clutch_pedal",
+      "label": "Soft clutch pedal",
+      "original": "Soft clutch pedal"
+    },
+    {
+      "id": "spongy_brake_pedal",
+      "label": "Spongy brake pedal",
+      "original": "Spongy brake pedal"
+    },
+    {
+      "id": "squealing_brakes",
+      "label": "Squealing brakes",
+      "original": "Squealing brakes"
+    },
+    {
+      "id": "squealing_noise_from_engine_bay",
+      "label": "Squealing noise from engine bay",
+      "original": "Squealing noise from engine bay"
+    },
+    {
+      "id": "stalling_at_idle",
+      "label": "Stalling at idle",
+      "original": "Stalling at idle"
+    },
+    {
+      "id": "steering_wheel_vibration",
+      "label": "Steering wheel vibration",
+      "original": "Steering wheel vibration"
+    },
+    {
+      "id": "stiff_steering_wheel",
+      "label": "Stiff steering wheel",
+      "original": "Stiff steering wheel"
+    },
+    {
+      "id": "sweet_smell_in_cabin",
+      "label": "Sweet smell in cabin",
+      "original": "Sweet smell in cabin"
+    },
+    {
+      "id": "tpms_warning_light_on",
+      "label": "TPMS warning light on",
+      "original": "TPMS warning light on"
+    },
+    {
+      "id": "temperature_gauge_in_red_zone",
+      "label": "Temperature gauge in red zone",
+      "original": "Temperature gauge in red zone"
+    },
+    {
+      "id": "transmission_overheating",
+      "label": "Transmission overheating",
+      "original": "Transmission overheating"
+    },
+    {
+      "id": "transmission_slipping",
+      "label": "Transmission slipping",
+      "original": "Transmission slipping"
+    },
+    {
+      "id": "transmission_won't_shift_gears",
+      "label": "Transmission won't shift gears",
+      "original": "Transmission won't shift gears"
+    },
+    {
+      "id": "turbo_lag",
+      "label": "Turbo lag",
+      "original": "Turbo lag"
+    },
+    {
+      "id": "uneven_tire_wear",
+      "label": "Uneven tire wear",
+      "original": "Uneven tire wear"
+    },
+    {
+      "id": "unusual_noise_from_ac_system",
+      "label": "Unusual noise from AC system",
+      "original": "Unusual noise from AC system"
+    },
+    {
+      "id": "vehicle_binding_during_turns",
+      "label": "Vehicle binding during turns",
+      "original": "Vehicle binding during turns"
+    },
+    {
+      "id": "vehicle_binding_on_turns",
+      "label": "Vehicle binding on turns",
+      "original": "Vehicle binding on turns"
+    },
+    {
+      "id": "vehicle_bounces_over_bumps",
+      "label": "Vehicle bounces over bumps",
+      "original": "Vehicle bounces over bumps"
+    },
+    {
+      "id": "vehicle_leans_to_one_side",
+      "label": "Vehicle leans to one side",
+      "original": "Vehicle leans to one side"
+    },
+    {
+      "id": "vehicle_vibration_at_high_speeds",
+      "label": "Vehicle vibration at high speeds",
+      "original": "Vehicle vibration at high speeds"
+    },
+    {
+      "id": "vibration_while_driving",
+      "label": "Vibration while driving",
+      "original": "Vibration while driving"
+    },
+    {
+      "id": "visible_coolant_leak_under_vehicle",
+      "label": "Visible coolant leak under vehicle",
+      "original": "Visible coolant leak under vehicle"
+    },
+    {
+      "id": "visible_coolant_puddle_under_vehicle",
+      "label": "Visible coolant puddle under vehicle",
+      "original": "Visible coolant puddle under vehicle"
+    },
+    {
+      "id": "visible_exhaust_leaks",
+      "label": "Visible exhaust leaks",
+      "original": "Visible exhaust leaks"
+    },
+    {
+      "id": "visible_fuel_leak_under_vehicle",
+      "label": "Visible fuel leak under vehicle",
+      "original": "Visible fuel leak under vehicle"
+    },
+    {
+      "id": "visible_wear_cracks_on_hoses",
+      "label": "Visible wear/cracks on hoses",
+      "original": "Visible wear/cracks on hoses"
+    },
+    {
+      "id": "warm_air_from_ac_vents",
+      "label": "Warm air from AC vents",
+      "original": "Warm air from AC vents"
+    },
+    {
+      "id": "warm_air_from_vents",
+      "label": "Warm air from vents",
+      "original": "Warm air from vents"
+    },
+    {
+      "id": "weak_airflow_from_vents",
+      "label": "Weak airflow from vents",
+      "original": "Weak airflow from vents"
+    },
+    {
+      "id": "weak_washer_fluid_spray",
+      "label": "Weak washer fluid spray",
+      "original": "Weak washer fluid spray"
+    },
+    {
+      "id": "wheel_wobbling",
+      "label": "Wheel wobbling",
+      "original": "Wheel wobbling"
+    },
+    {
+      "id": "whining_noise_from_drivetrain",
+      "label": "Whining noise from drivetrain",
+      "original": "Whining noise from drivetrain"
+    },
+    {
+      "id": "whining_noise_from_rear_end",
+      "label": "Whining noise from rear end",
+      "original": "Whining noise from rear end"
+    },
+    {
+      "id": "whining_noise_when_turning",
+      "label": "Whining noise when turning",
+      "original": "Whining noise when turning"
+    },
+    {
+      "id": "window_does_not_move",
+      "label": "Window does not move",
+      "original": "Window does not move"
+    },
+    {
+      "id": "window_moves_intermittently",
+      "label": "Window moves intermittently",
+      "original": "Window moves intermittently"
+    },
+    {
+      "id": "window_off_track",
+      "label": "Window off track",
+      "original": "Window off track"
+    },
+    {
+      "id": "window_stuck_in_one_position",
+      "label": "Window stuck in one position",
+      "original": "Window stuck in one position"
+    },
+    {
+      "id": "wipers_not_working",
+      "label": "Wipers not working",
+      "original": "Wipers not working"
+    },
+    {
+      "id": "wipers_operate_intermittently",
+      "label": "Wipers operate intermittently",
+      "original": "Wipers operate intermittently"
+    }
+  ],
+  "warning_lights": [
+    {
+      "id": "abs_light_stays_on",
+      "label": "ABS light stays on"
+    },
+    {
+      "id": "abs_warning_light_on",
+      "label": "ABS warning light on"
+    },
+    {
+      "id": "battery_warning_light_on",
+      "label": "Battery warning light on"
+    },
+    {
+      "id": "brake_warning_light_on",
+      "label": "Brake warning light on"
+    },
+    {
+      "id": "check_engine_light_on",
+      "label": "Check engine light on"
+    },
+    {
+      "id": "dim_headlight",
+      "label": "Dim headlight"
+    },
+    {
+      "id": "dim_headlights",
+      "label": "Dim headlights"
+    },
+    {
+      "id": "gas_cap_warning_light",
+      "label": "Gas cap warning light"
+    },
+    {
+      "id": "glow_plug_indicator_light_stays_on",
+      "label": "Glow plug indicator light stays on"
+    },
+    {
+      "id": "headlight_not_working",
+      "label": "Headlight not working"
+    },
+    {
+      "id": "low_coolant_warning_light",
+      "label": "Low coolant warning light"
+    },
+    {
+      "id": "low_oil_pressure_warning_light",
+      "label": "Low oil pressure warning light"
+    },
+    {
+      "id": "tpms_warning_light_on",
+      "label": "TPMS warning light on"
+    }
+  ],
+  "categories": [
+    "ABS System",
+    "Brake System",
+    "Air Conditioning System",
+    "Cooling System",
+    "Engine Components",
+    "Engine Compartment",
+    "Transmission",
+    "Drivetrain",
+    "Electrical System",
+    "Fuel System",
+    "Steering",
+    "Suspension System",
+    "Wheels & Tires",
+    "Emissions System",
+    "Liquid Systems"
+  ]
+}

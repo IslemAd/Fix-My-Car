@@ -1,0 +1,181 @@
+symptom,category,diagnosis,repair_action,part_involved,severity,estimated_cost_min,estimated_cost_max,urgency
+clicking noise when starting engine,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+engine clicks but wont start,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+car makes clicking sound on startup,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+rapid clicking when turning key,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+battery dead car wont start,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+car wont start battery light on,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+dim headlights wont start,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+no power when turning key,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+dashboard lights dim when starting,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+car needs jump start every morning,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+battery keeps dying overnight,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+slow crank then nothing,engine,Dead or weak battery,Replace or recharge battery,Battery,low,100,200,medium
+single click when starting,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+starter motor not engaging,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+grinding noise when starting car,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+whirring sound but engine wont turn,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+starter spins but engine doesnt crank,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+starter makes buzzing noise,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+nothing happens when turning key,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+engine wont turn over at all,engine,Faulty starter motor,Replace starter motor,Starter Motor,medium,300,600,high
+engine turns over but wont start,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+car cranks but no start,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+no fuel getting to engine,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+fuel pump not working,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+car stalls then wont restart,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+whining noise from fuel tank,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+engine sputters and dies,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+loss of power then stall,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+car dies when accelerating hard,fuel,Fuel pump failure,Replace fuel pump,Fuel Pump,high,400,800,high
+car wont start after sitting,fuel,Clogged fuel filter,Replace fuel filter,Fuel Filter,low,50,150,medium
+engine sputters wont start,fuel,Clogged fuel filter,Replace fuel filter,Fuel Filter,low,50,150,medium
+hesitation when accelerating,fuel,Clogged fuel filter,Replace fuel filter,Fuel Filter,low,50,150,medium
+car stalls at low speed,fuel,Clogged fuel filter,Replace fuel filter,Fuel Filter,low,50,150,medium
+poor acceleration,fuel,Clogged fuel filter,Replace fuel filter,Fuel Filter,low,50,150,medium
+engine stumbles under load,fuel,Clogged fuel filter,Replace fuel filter,Fuel Filter,low,50,150,medium
+hard to start when cold,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+engine misfires on startup,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+rough idle and misfiring,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+check engine light flashing,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+car jerks while driving,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+poor fuel economy misfires,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+engine backfires,engine,Faulty ignition coil,Replace ignition coil,Ignition Coil,medium,150,300,high
+car stalls at idle,engine,Dirty idle air control valve,Clean or replace IAC valve,Idle Air Control Valve,low,100,250,medium
+rough idle when stopped,engine,Dirty idle air control valve,Clean or replace IAC valve,Idle Air Control Valve,low,100,250,medium
+idle speed fluctuates,engine,Dirty idle air control valve,Clean or replace IAC valve,Idle Air Control Valve,low,100,250,medium
+engine dies at red lights,engine,Dirty idle air control valve,Clean or replace IAC valve,Idle Air Control Valve,low,100,250,medium
+rpms go up and down at idle,engine,Dirty idle air control valve,Clean or replace IAC valve,Idle Air Control Valve,low,100,250,medium
+car stalls when coming to stop,engine,Dirty idle air control valve,Clean or replace IAC valve,Idle Air Control Valve,low,100,250,medium
+hissing noise from engine,engine,Vacuum leak,Repair vacuum hoses,Vacuum Hoses,medium,100,300,medium
+rough idle high rpm,engine,Vacuum leak,Repair vacuum hoses,Vacuum Hoses,medium,100,300,medium
+check engine light vacuum leak,engine,Vacuum leak,Repair vacuum hoses,Vacuum Hoses,medium,100,300,medium
+poor acceleration and idle,engine,Vacuum leak,Repair vacuum hoses,Vacuum Hoses,medium,100,300,medium
+whistling sound under hood,engine,Vacuum leak,Repair vacuum hoses,Vacuum Hoses,medium,100,300,medium
+engine overheating quickly,cooling,Faulty thermostat,Replace thermostat,Thermostat,medium,150,300,high
+temperature gauge goes high,cooling,Faulty thermostat,Replace thermostat,Thermostat,medium,150,300,high
+heater blows cold air,cooling,Faulty thermostat,Replace thermostat,Thermostat,medium,150,300,high
+engine takes long to warm up,cooling,Faulty thermostat,Replace thermostat,Thermostat,medium,150,300,high
+temperature fluctuates wildly,cooling,Faulty thermostat,Replace thermostat,Thermostat,medium,150,300,high
+overheating in traffic,cooling,Faulty thermostat,Replace thermostat,Thermostat,medium,150,300,high
+coolant leaking from front of engine,cooling,Water pump failure,Replace water pump,Water Pump,high,300,700,critical
+whining noise from water pump,cooling,Water pump failure,Replace water pump,Water Pump,high,300,700,critical
+engine overheating coolant leak,cooling,Water pump failure,Replace water pump,Water Pump,high,300,700,critical
+steam coming from engine,cooling,Water pump failure,Replace water pump,Water Pump,high,300,700,critical
+grinding noise from engine front,cooling,Water pump failure,Replace water pump,Water Pump,high,300,700,critical
+coolant leaking under car,cooling,Radiator leak,Repair or replace radiator,Radiator,high,400,900,critical
+radiator leaking green fluid,cooling,Radiator leak,Repair or replace radiator,Radiator,high,400,900,critical
+overheating coolant low,cooling,Radiator leak,Repair or replace radiator,Radiator,high,400,900,critical
+puddle of coolant under car,cooling,Radiator leak,Repair or replace radiator,Radiator,high,400,900,critical
+radiator cracked and leaking,cooling,Radiator leak,Repair or replace radiator,Radiator,high,400,900,critical
+white smoke from exhaust,engine,Blown head gasket,Replace head gasket,Head Gasket,critical,1000,2500,critical
+milky oil on dipstick,engine,Blown head gasket,Replace head gasket,Head Gasket,critical,1000,2500,critical
+overheating and white smoke,engine,Blown head gasket,Replace head gasket,Head Gasket,critical,1000,2500,critical
+coolant in oil,engine,Blown head gasket,Replace head gasket,Head Gasket,critical,1000,2500,critical
+bubbles in coolant reservoir,engine,Blown head gasket,Replace head gasket,Head Gasket,critical,1000,2500,critical
+sweet smell from exhaust,engine,Blown head gasket,Replace head gasket,Head Gasket,critical,1000,2500,critical
+squeaking noise when braking,brakes,Worn brake pads,Replace brake pads,Brake Pads,medium,150,350,high
+squealing brakes,brakes,Worn brake pads,Replace brake pads,Brake Pads,medium,150,350,high
+grinding noise when stopping,brakes,Worn brake pads,Replace brake pads,Brake Pads,medium,150,350,high
+brake pedal vibrates,brakes,Worn brake pads,Replace brake pads,Brake Pads,medium,150,350,high
+takes longer to stop,brakes,Worn brake pads,Replace brake pads,Brake Pads,medium,150,350,high
+metal scraping sound braking,brakes,Worn brake pads,Replace brake pads,Brake Pads,medium,150,350,high
+car shakes when braking,brakes,Warped brake rotors,Resurface or replace rotors,Brake Rotors,medium,200,500,high
+steering wheel vibrates braking,brakes,Warped brake rotors,Resurface or replace rotors,Brake Rotors,medium,200,500,high
+pulsating brake pedal,brakes,Warped brake rotors,Resurface or replace rotors,Brake Rotors,medium,200,500,high
+vibration when stopping,brakes,Warped brake rotors,Resurface or replace rotors,Brake Rotors,medium,200,500,high
+shuddering when braking,brakes,Warped brake rotors,Resurface or replace rotors,Brake Rotors,medium,200,500,high
+car bounces excessively,suspension,Worn shock absorbers,Replace shock absorbers,Shock Absorbers,medium,400,900,medium
+rough ride over bumps,suspension,Worn shock absorbers,Replace shock absorbers,Shock Absorbers,medium,400,900,medium
+nose dives when braking,suspension,Worn shock absorbers,Replace shock absorbers,Shock Absorbers,medium,400,900,medium
+car sways on turns,suspension,Worn shock absorbers,Replace shock absorbers,Shock Absorbers,medium,400,900,medium
+uneven tire wear,suspension,Worn shock absorbers,Replace shock absorbers,Shock Absorbers,medium,400,900,medium
+bouncy ride,suspension,Worn shock absorbers,Replace shock absorbers,Shock Absorbers,medium,400,900,medium
+clunking noise over bumps,suspension,Worn ball joints,Replace ball joints,Ball Joints,high,300,700,high
+steering feels loose,suspension,Worn ball joints,Replace ball joints,Ball Joints,high,300,700,high
+front end clunking noise,suspension,Worn ball joints,Replace ball joints,Ball Joints,high,300,700,high
+wandering steering,suspension,Worn ball joints,Replace ball joints,Ball Joints,high,300,700,high
+knocking sound from suspension,suspension,Worn ball joints,Replace ball joints,Ball Joints,high,300,700,high
+car pulls to one side,suspension,Wheels out of alignment,Wheel alignment,Wheels,low,80,150,medium
+steering wheel off center,suspension,Wheels out of alignment,Wheel alignment,Wheels,low,80,150,medium
+uneven tire wear,suspension,Wheels out of alignment,Wheel alignment,Wheels,low,80,150,medium
+car drifts while driving straight,suspension,Wheels out of alignment,Wheel alignment,Wheels,low,80,150,medium
+crooked steering wheel,suspension,Wheels out of alignment,Wheel alignment,Wheels,low,80,150,medium
+hard to turn steering wheel,steering,Faulty power steering pump,Replace power steering pump,Power Steering Pump,high,350,700,high
+whining noise when turning,steering,Faulty power steering pump,Replace power steering pump,Power Steering Pump,high,350,700,high
+steering stiff at low speed,steering,Faulty power steering pump,Replace power steering pump,Power Steering Pump,high,350,700,high
+groaning sound when steering,steering,Faulty power steering pump,Replace power steering pump,Power Steering Pump,high,350,700,high
+power steering not working,steering,Faulty power steering pump,Replace power steering pump,Power Steering Pump,high,350,700,high
+clutch slipping,transmission,Worn clutch,Replace clutch,Clutch,high,800,1500,high
+burning smell when driving,transmission,Worn clutch,Replace clutch,Clutch,high,800,1500,high
+hard to shift gears,transmission,Worn clutch,Replace clutch,Clutch,high,800,1500,high
+clutch pedal feels soft,transmission,Worn clutch,Replace clutch,Clutch,high,800,1500,high
+car wont move clutch engaged,transmission,Worn clutch,Replace clutch,Clutch,high,800,1500,high
+rpm increases but car doesnt accelerate,transmission,Worn clutch,Replace clutch,Clutch,high,800,1500,high
+transmission slipping,transmission,Low transmission fluid,Refill transmission fluid,Transmission Fluid,low,100,200,high
+delayed gear engagement,transmission,Low transmission fluid,Refill transmission fluid,Transmission Fluid,low,100,200,high
+harsh shifting,transmission,Low transmission fluid,Refill transmission fluid,Transmission Fluid,low,100,200,high
+transmission overheating,transmission,Low transmission fluid,Refill transmission fluid,Transmission Fluid,low,100,200,high
+gears grinding,transmission,Low transmission fluid,Refill transmission fluid,Transmission Fluid,low,100,200,high
+ac not cooling,ac,Faulty AC compressor,Replace AC compressor,AC Compressor,high,600,1200,medium
+ac blows warm air,ac,Faulty AC compressor,Replace AC compressor,AC Compressor,high,600,1200,medium
+loud noise when ac on,ac,Faulty AC compressor,Replace AC compressor,AC Compressor,high,600,1200,medium
+ac compressor not engaging,ac,Faulty AC compressor,Replace AC compressor,AC Compressor,high,600,1200,medium
+no cold air from vents,ac,Faulty AC compressor,Replace AC compressor,AC Compressor,high,600,1200,medium
+ac not as cold as before,ac,Low AC refrigerant,Recharge AC system,Refrigerant,low,100,250,low
+ac takes long to cool,ac,Low AC refrigerant,Recharge AC system,Refrigerant,low,100,250,low
+weak airflow from ac,ac,Low AC refrigerant,Recharge AC system,Refrigerant,low,100,250,low
+ac only cold when driving,ac,Low AC refrigerant,Recharge AC system,Refrigerant,low,100,250,low
+battery keeps dying,electrical,Alternator failure,Replace alternator,Alternator,high,400,800,high
+dim headlights while driving,electrical,Alternator failure,Replace alternator,Alternator,high,400,800,high
+warning light on dashboard,electrical,Alternator failure,Replace alternator,Alternator,high,400,800,high
+electrical problems multiple,electrical,Alternator failure,Replace alternator,Alternator,high,400,800,high
+car dies while driving,electrical,Alternator failure,Replace alternator,Alternator,high,400,800,high
+battery light on,electrical,Alternator failure,Replace alternator,Alternator,high,400,800,high
+rough idle,engine,Worn spark plugs,Replace spark plugs,Spark Plugs,low,100,250,medium
+engine misfiring,engine,Worn spark plugs,Replace spark plugs,Spark Plugs,low,100,250,medium
+poor fuel economy,engine,Worn spark plugs,Replace spark plugs,Spark Plugs,low,100,250,medium
+hard to start,engine,Worn spark plugs,Replace spark plugs,Spark Plugs,low,100,250,medium
+engine lacks power,engine,Worn spark plugs,Replace spark plugs,Spark Plugs,low,100,250,medium
+check engine light misfire,engine,Worn spark plugs,Replace spark plugs,Spark Plugs,low,100,250,medium
+loss of power acceleration,exhaust,Clogged catalytic converter,Replace catalytic converter,Catalytic Converter,high,800,2500,high
+rotten egg smell,exhaust,Clogged catalytic converter,Replace catalytic converter,Catalytic Converter,high,800,2500,high
+poor fuel economy,exhaust,Clogged catalytic converter,Replace catalytic converter,Catalytic Converter,high,800,2500,high
+check engine light catalytic,exhaust,Clogged catalytic converter,Replace catalytic converter,Catalytic Converter,high,800,2500,high
+engine wont rev past certain rpm,exhaust,Clogged catalytic converter,Replace catalytic converter,Catalytic Converter,high,800,2500,high
+sulfur smell from exhaust,exhaust,Clogged catalytic converter,Replace catalytic converter,Catalytic Converter,high,800,2500,high
+humming noise from wheel,wheels,Worn wheel bearing,Replace wheel bearing,Wheel Bearing,high,250,600,high
+grinding noise from wheel,wheels,Worn wheel bearing,Replace wheel bearing,Wheel Bearing,high,250,600,high
+noise gets louder with speed,wheels,Worn wheel bearing,Replace wheel bearing,Wheel Bearing,high,250,600,high
+wheel makes noise when turning,wheels,Worn wheel bearing,Replace wheel bearing,Wheel Bearing,high,250,600,high
+roaring sound from tires,wheels,Worn wheel bearing,Replace wheel bearing,Wheel Bearing,high,250,600,high
+loud exhaust noise,exhaust,Exhaust leak,Repair exhaust system,Exhaust System,medium,150,500,high
+exhaust smell in cabin,exhaust,Exhaust leak,Repair exhaust system,Exhaust System,medium,150,500,high
+ticking noise from engine,exhaust,Exhaust leak,Repair exhaust system,Exhaust System,medium,150,500,high
+decreased fuel economy,exhaust,Exhaust leak,Repair exhaust system,Exhaust System,medium,150,500,high
+hissing from exhaust,exhaust,Exhaust leak,Repair exhaust system,Exhaust System,medium,150,500,high
+check engine light on,engine,Faulty oxygen sensor,Replace oxygen sensor,Oxygen Sensor,medium,150,350,medium
+poor fuel economy,engine,Faulty oxygen sensor,Replace oxygen sensor,Oxygen Sensor,medium,150,350,medium
+rough idle,engine,Faulty oxygen sensor,Replace oxygen sensor,Oxygen Sensor,medium,150,350,medium
+failed emissions test,engine,Faulty oxygen sensor,Replace oxygen sensor,Oxygen Sensor,medium,150,350,medium
+black smoke from exhaust,engine,Faulty oxygen sensor,Replace oxygen sensor,Oxygen Sensor,medium,150,350,medium
+poor acceleration,engine,Dirty air filter,Replace air filter,Air Filter,low,20,50,low
+reduced fuel economy,engine,Dirty air filter,Replace air filter,Air Filter,low,20,50,low
+engine sounds rough,engine,Dirty air filter,Replace air filter,Air Filter,low,20,50,low
+black smoke exhaust,engine,Dirty air filter,Replace air filter,Air Filter,low,20,50,low
+check engine light,engine,Dirty air filter,Replace air filter,Air Filter,low,20,50,low
+engine stalls after starting,engine,Faulty mass airflow sensor,Replace MAF sensor,MAF Sensor,medium,200,400,medium
+rough idle,engine,Faulty mass airflow sensor,Replace MAF sensor,MAF Sensor,medium,200,400,medium
+hesitation during acceleration,engine,Faulty mass airflow sensor,Replace MAF sensor,MAF Sensor,medium,200,400,medium
+check engine light maf,engine,Faulty mass airflow sensor,Replace MAF sensor,MAF Sensor,medium,200,400,medium
+hard to start,engine,Faulty mass airflow sensor,Replace MAF sensor,MAF Sensor,medium,200,400,medium
+car hesitates when accelerating,engine,Faulty throttle position sensor,Replace TPS,Throttle Position Sensor,medium,100,250,medium
+jerky acceleration,engine,Faulty throttle position sensor,Replace TPS,Throttle Position Sensor,medium,100,250,medium
+idle surges up and down,engine,Faulty throttle position sensor,Replace TPS,Throttle Position Sensor,medium,100,250,medium
+poor fuel economy,engine,Faulty throttle position sensor,Replace TPS,Throttle Position Sensor,medium,100,250,medium
+engine stalls randomly,engine,Faulty throttle position sensor,Replace TPS,Throttle Position Sensor,medium,100,250,medium
+rough idle,engine,Dirty throttle body,Clean throttle body,Throttle Body,low,80,150,low
+stalling,engine,Dirty throttle body,Clean throttle body,Throttle Body,low,80,150,low
+poor acceleration,engine,Dirty throttle body,Clean throttle body,Throttle Body,low,80,150,low
+check engine light,engine,Dirty throttle body,Clean throttle body,Throttle Body,low,80,150,low
+hesitation on acceleration,engine,Dirty throttle body,Clean throttle body,Throttle Body,low,80,150,low
